@@ -6,26 +6,37 @@
 <br>
 
 ## About
-Corporate intelligence and fraud-risk professional with a cyber background. Years of third-party due diligence, fraud escalation and security governance. Master's student in Network Infrastructure and Security. Based in France.
+Corporate intelligence and fraud-risk professional with a cyber background. Years of third-party due diligence, fraud escalation and security governance.
 
 <br>
 
 ## Focus & Expertise
-* **Due diligence & fraud risk:** third-party and vendor reviews, fraud escalation, source provenance and audit trails.
-* **OSINT & corporate intelligence:** entity resolution, link analysis, asset tracing, corporate and cadastral registry research.
+* **Due diligence & fraud risk**: third-party and vendor reviews, fraud escalation, source provenance and audit trails.
+* **OSINT & corporate intelligence**: entity resolution, link analysis, asset tracing, corporate and cadastral registry research.
+
+<br>
+
+## Education:
+* **Master**: Networks, Infrastructure, and Security Expert - EFREI Paris Panthéon-Assas
+* **Bachelor**: Application Designer & Developer - WebTech Institute
+* **LXP**: Systems Programming & Software Engineering - Université du Québec à Montréal
+* **LXP**: IT Administration & Management - Universitat Pompeu Fabra
+* **LXP**: Multimedia & Information Resource Design - Dublin City University
 
 <br>
 
 ## Credentials
-* **Basel Institute on Governance:** Visualise Cases and Flows of Money, Open-Source Intelligence, Data Cleaning and Harvesting, Financial Analysis using Excel (Oct 2026)
-* **ACFE:** Student Member
-* **Education:** Master ERIS, EFREI Paris Panthéon-Assas (2025–2027) · Bachelor, Application Designer & Developer, WebTech Institute (2022–2025)
+* **Basel Institute on Governance**: Visualise Cases and Flows of Money, Open-Source Intelligence, Data Cleaning and Harvesting, Financial Analysis using Excel
+
+<br>
+
+## Membership
+* **ACFE**
 
 <br>
 
 ## Side Projects
-* **[Nordath](https://nordath.com/)** ([repo](https://github.com/Nordath)) – B2B SaaS and business intelligence platform for real estate cadastral mapping and data pipelines.
-* **[Cairn](https://github.com/Cairn-client)** – co-op infrastructure launcher tooling for turning single-player games into shared experiences.
+* **[Nordath](https://nordath.com/)** ([repo](https://github.com/Nordath)) – Verification infrastructure for AI-generated content.
 
 <br>
 
