@@ -57,6 +57,6 @@ SOC coordinator in a cybersecurity team: SOC KPI reporting, mission planning, in
 
 ## Connect
 * **Portfolio:** [compagnonromain.com](https://compagnonromain.com/)
-* **ORCID** [@cmpnn_romain](https://orcid.org/0009-0005-9625-7963)
+* **ORCID** [0009-0005-9625-7963](https://orcid.org/0009-0005-9625-7963)
 * **X:** [@cmpnn_romain](https://x.com/cmpnn_romain)
 * **LinkedIn:** [in/compagnonromain](https://www.linkedin.com/in/compagnonromain/)
